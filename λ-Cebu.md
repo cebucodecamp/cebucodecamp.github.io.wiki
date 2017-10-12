@@ -40,4 +40,4 @@ New members:
 
 Past meetings/activities:
 
-* **2017-Oct-11**: First regular meeting. Topics: GraphQL, TDD/tests, low-trust secret sharing using polynomials, cigarette smokers problem. [More details here, thanks to Andrea!](https://pste.eu/p/8LlU.html)
+* **2017-Oct-10**: First regular meeting. Topics: GraphQL, TDD/tests, low-trust secret sharing using polynomials, cigarette smokers problem. [More details here, thanks to Andrea!](https://pste.eu/p/8LlU.html)
